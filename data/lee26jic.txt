@@ -1,0 +1,9 @@
+@article{lee2026ventpilot,
+    title={Development and validation of VentPilot: an AI-based recommendation system for mechanical ventilation},
+    author={Hong Yeul Lee and Gaon An and Yeonwoo Jeong and Edward J. Schenck and Ho Geol Ryu and Brian W. Pickering and Vitaly Herasevich and Daniel A. Diedrich and Seungyong Moon and Hyun-Lim Yang and Hyung-Chul Lee and Wun Hur and Jaewon Choi and Seokjun Lee and Jeongjae Lee and Won-Seok Hur and Sebin Kim and Yoonshik Kim and Rajesh Ranganath and Kyunghyun Cho and Sang-Min Lee and Hyun Oh Song},
+    journal={Journal of Intensive Care},
+    volume={14},
+    pages={107},
+    year={2026},
+    doi={10.1186/s40560-026-00947-7}
+}
